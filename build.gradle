@@ -26,6 +26,9 @@ dependencies {
 	implementation 'org.springframework.boot:spring-boot-starter-data-mongodb'
 	//devtools
 	developmentOnly 'org.springframework.boot:spring-boot-devtools'
+
+	//spring security
+	implementation 'org.springframework.boot:spring-boot-starter-security'
 }
 
 springBoot{
