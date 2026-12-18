@@ -29,6 +29,15 @@ dependencies {
 
 	//spring security
 	implementation 'org.springframework.boot:spring-boot-starter-security'
+
+	// JWT API
+    implementation 'io.jsonwebtoken:jjwt-api:0.13.0'
+    
+    // JWT implementation
+    runtimeOnly 'io.jsonwebtoken:jjwt-impl:0.13.0'
+    
+    // JSON processing
+    runtimeOnly 'io.jsonwebtoken:jjwt-jackson:0.13.0'
 }
 
 springBoot{
